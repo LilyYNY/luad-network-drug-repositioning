@@ -44,3 +44,7 @@ The current workflow is organized around the following major steps:
 09_target_prioritization
 10_drug_repositioning
 11_validation_planning
+
+Notes
+This is an ongoing interdisciplinary research project. This public repository currently provides a high-level description of the computational workflow and research design.
+Raw data, unpublished complete results, experimental validation details, and restricted materials are not included in this repository.
